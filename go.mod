@@ -3,7 +3,9 @@ module github.com/joefazee/mcp-server-shop
 go 1.24.4
 
 require (
+	github.com/go-resty/resty/v2 v2.16.5 // indirect
 	github.com/joho/godotenv v1.5.1 // indirect
 	github.com/sirupsen/logrus v1.9.3 // indirect
-	golang.org/x/sys v0.0.0-20220715151400-c0bba94af5f8 // indirect
+	golang.org/x/net v0.33.0 // indirect
+	golang.org/x/sys v0.28.0 // indirect
 )
